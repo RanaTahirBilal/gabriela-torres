@@ -1,6 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en"><head>
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport">
     <meta name="author" content="Gabriela Torres">
@@ -33,9 +31,30 @@
                  {"@type":"CollegeOrUniversity","name":"Arizona State University"}]}
     </script>
 <link rel="icon" type="image/svg+xml" href="vendor/img/favicon.svg">
+<style id="a11y-fixes">
+/* Accessibility, WCAG 2.2 AA. Added 2026-11-30. No layout or typography is changed by this block. */
+.a11y-skip{position:absolute;left:-9999px;top:0;z-index:100000;display:inline-block;
+ padding:12px 20px;background:#111;color:#fff;font:600 15px/1.2 system-ui,-apple-system,sans-serif;
+ text-decoration:underline;border-radius:0 0 4px 0}
+.a11y-skip:focus{left:0}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,
+summary:focus-visible,[tabindex]:focus-visible,[role="button"]:focus-visible{
+ outline-width:3px !important;outline-style:solid !important;outline-color:#1363DF !important;
+ outline-offset:2px !important;box-shadow:0 0 0 3px #1363DF !important}
+.side-menu a:focus-visible,.sidemenu_btn:focus-visible,.close_side_menu:focus-visible{
+ outline-width:3px !important;outline-style:solid !important;outline-color:#ffffff !important;
+ outline-offset:3px !important;box-shadow:0 0 0 3px #ffffff !important}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;
+ transition-duration:.001ms !important;scroll-behavior:auto !important}}
+
+/* measured colour corrections for this site */
+.text-red:not(.gt-name-accent){color:#E9B25C}
+</style>
 </head>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="90">
+<body data-spy="scroll" data-target=".navbar" data-offset="90"><a class="a11y-skip" href="#home">Skip to main content</a>
+
 
 <!-- START HEADER -->
 <header>
@@ -71,11 +90,11 @@
             <div class="side-footer w-100">
                 <!-- Needs Client Confirmation: no verified public social profile for Gabriela Torres was
                      confirmed by photo match, so no social icons are published here. Add only after a match. -->
-                <p>&copy; 2026 Gabriela Torres</p>
+                <p>© 2026 Gabriela Torres</p>
             </div>
         </div>
     </div>
-    <a id="close_side_menu" href="javascript:void(0);"></a>
+    <a id="close_side_menu" href="javascript:void(0);" aria-label="Close the menu"></a>
 </header>
 <!-- END HEADER -->
 
@@ -83,7 +102,7 @@
 <div class="loader-bg">
     <div class="svg-loader">
         <svg viewBox="0 0 100 100">
-            <circle cx="50" cy="50" r="45" />
+            <circle cx="50" cy="50" r="45"></circle>
         </svg>
     </div>
 </div>
@@ -96,8 +115,8 @@
             <div class="row align-items-center">
                 <div class="col-12 col-lg-7 offset-lg-1 wow fadeInLeft content-margin" data-wow-duration="1.5s" data-wow-delay="1.2s">
                     <div class="area-heading">
-                        <p class="gt-eyebrow alt-font">Gates Foundation &middot; Postsecondary Success</p>
-                        <h1 class="main-font text-white font-weight-bold mb-4">Gabriela <span class="d-block text-red gt-name-accent">Torres</span></h1>
+                        <p class="gt-eyebrow alt-font">Gates Foundation · Postsecondary Success</p>
+                        <h1 class="main-font text-white font-weight-bold mb-4" data-a11y-id="0">Gabriela <span class="d-block text-red gt-name-accent">Torres</span></h1>
                         <p class="text-white alt-font mb-4 gt-lede">Deputy Director, Transformation at Scale. One campus improving is a story. Hundreds improving together is a system changing. Her work is the second kind, built with partners across the country on evidence that travels.</p>
                         <a href="#portfolio-area" class="scroll btn btn-medium btn-rounded btn-trans-white">See the work</a>
                     </div>
@@ -108,18 +127,18 @@
             <div class="container">
                 <div class="row text-center text-lg-left">
                     <div class="col-12 col-md-4 about-media wow zoomIn" data-wow-duration="1.5s" data-wow-delay="1.2s">
-                        <span class="about-icon"><a href="#about" class="scroll"><i class="las la-project-diagram"></i></a></span>
-                        <h4 class="small-heading main-font">Change That Holds</h4>
+                        <span class="about-icon"><a href="#about" class="scroll" aria-label="Go to A degree is a door. Not everyone gets the same key."><i class="las la-project-diagram"></i></a></span>
+                        <h4 class="small-heading main-font" data-a11y-id="1" aria-level="2">Change That Holds</h4>
                         <p class="small-text alt-font">Not one campus improving. Change that survives contact with hundreds of institutions that do not resemble each other.</p>
                     </div>
                     <div class="col-12 col-md-4 about-media wow zoomIn" data-wow-duration="1.5s" data-wow-delay="1.5s">
-                        <span class="about-icon"><a href="#focus" class="scroll"><i class="las la-chart-line"></i></a></span>
-                        <h4 class="small-heading main-font">Evidence, Then Practice</h4>
+                        <span class="about-icon"><a href="#focus" class="scroll" aria-label="Go to What the strategy is actually for."><i class="las la-chart-line"></i></a></span>
+                        <h4 class="small-heading main-font" data-a11y-id="2" aria-level="2">Evidence, Then Practice</h4>
                         <p class="small-text alt-font">Understand, implement, learn from, share. The order is the method. Skip a step and you get a pilot nobody can repeat.</p>
                     </div>
                     <div class="col-12 col-md-4 about-media wow zoomIn" data-wow-duration="1.5s" data-wow-delay="1.8s">
-                        <span class="about-icon"><a href="#portfolio-area" class="scroll"><i class="las la-user-graduate"></i></a></span>
-                        <h4 class="small-heading main-font">Student Affairs At Heart</h4>
+                        <span class="about-icon"><a href="#portfolio-area" class="scroll" aria-label="Go to From the tutoring table to national strategy."><i class="las la-user-graduate"></i></a></span>
+                        <h4 class="small-heading main-font" data-a11y-id="3" aria-level="2">Student Affairs At Heart</h4>
                         <p class="small-text alt-font">Her own description. Years spent across a desk from students still set the standard the national strategy is measured against.</p>
                     </div>
                 </div>
@@ -142,7 +161,7 @@
             <div class="col-sm-12 col-md-6 pl-md-5 wow fadeInRight order-1 order-md-1" data-wow-duration="1.5s" data-wow-delay=".5s">
                 <div class="about-heading">
                     <p class="text-small alt-font text-red">About</p>
-                    <h2 class="heading margin_heading main-font">A degree is a door. Not everyone gets the same key.</h2>
+                    <h2 class="heading margin_heading main-font" data-a11y-id="4">A degree is a door. Not everyone gets the same key.</h2>
                     <p class="info">Gabriela Torres is Deputy Director, Transformation at Scale on the Postsecondary Success team at the Gates Foundation. She leads a team that works with partners across the country on a four-part discipline: understand what works, implement it, learn from what happens, then share it so the next institution does not start from nothing.</p>
                     <p class="info my-4">The premise underneath the strategy is not complicated. Postsecondary success is how economic and social mobility actually happens in this country. And it is not acceptable that some students, especially Black, Indigenous, Latinx and low-income students, meet specific and systemic barriers that keep them from the full value of the education they enrolled in.</p>
                     <p class="info my-4">Scale is the hard part. Anything can be made to work once, with enough attention on one campus. Making it hold across many, without the attention, is the problem she was hired to solve. She holds a BA in Hispanic Studies from Boston College and a master's in higher and postsecondary education from Arizona State University.</p>
@@ -161,7 +180,7 @@
             <div class="col-12 text-center">
                 <div class="heading-area">
                     <span class="sub-heading text-red alt-font mb-2">Focus</span>
-                    <h4 class="heading main-font">What the strategy is actually for.</h4>
+                    <h4 class="heading main-font" data-a11y-id="5" aria-level="3">What the strategy is actually for.</h4>
                 </div>
             </div>
         </div>
@@ -169,28 +188,28 @@
             <div class="col-12 col-md-6 wow fadeInUp" data-wow-duration="1.2s" data-wow-delay=".1s">
                 <div class="gt-card">
                     <i class="las la-arrow-up gt-card-icon"></i>
-                    <h5 class="main-font">Economic and social mobility</h5>
+                    <h5 class="main-font" data-a11y-id="6" aria-level="4">Economic and social mobility</h5>
                     <p class="alt-font">Education treated as the mechanism it is. The measure is not enrolment. It is what a life looks like afterwards.</p>
                 </div>
             </div>
             <div class="col-12 col-md-6 wow fadeInUp" data-wow-duration="1.2s" data-wow-delay=".2s">
                 <div class="gt-card">
                     <i class="las la-unlock gt-card-icon"></i>
-                    <h5 class="main-font">Systemic barriers</h5>
+                    <h5 class="main-font" data-a11y-id="7" aria-level="4">Systemic barriers</h5>
                     <p class="alt-font">Named rather than implied. Barriers that fall specifically on Black, Indigenous, Latinx and low-income students, and that were built, which means they can be unbuilt.</p>
                 </div>
             </div>
             <div class="col-12 col-md-6 wow fadeInUp" data-wow-duration="1.2s" data-wow-delay=".3s">
                 <div class="gt-card">
                     <i class="las la-flask gt-card-icon"></i>
-                    <h5 class="main-font">Evidence-based transformation</h5>
+                    <h5 class="main-font" data-a11y-id="8" aria-level="4">Evidence-based transformation</h5>
                     <p class="alt-font">Measured, repeatable, and portable. If it cannot be handed to the next institution, it has not worked yet.</p>
                 </div>
             </div>
             <div class="col-12 col-md-6 wow fadeInUp" data-wow-duration="1.2s" data-wow-delay=".4s">
                 <div class="gt-card">
                     <i class="las la-hands-helping gt-card-icon"></i>
-                    <h5 class="main-font">Partners across the country</h5>
+                    <h5 class="main-font" data-a11y-id="9" aria-level="4">Partners across the country</h5>
                     <p class="alt-font">Done with institutions and networks, not delivered to them. The people closest to the students hold the knowledge.</p>
                 </div>
             </div>
@@ -206,7 +225,7 @@
             <div class="col-12 col-lg-10 offset-lg-1 text-center wow fadeIn" data-wow-duration="1.5s">
                 <i class="las la-quote-left gt-quote-mark" aria-hidden="true"></i>
                 <blockquote class="gt-quote-text main-font">An honorary student affairs professional at heart.</blockquote>
-                <p class="gt-quote-cite alt-font">Gabriela Torres, on her own leadership &middot; Gates Foundation profile</p>
+                <p class="gt-quote-cite alt-font">Gabriela Torres, on her own leadership · Gates Foundation profile</p>
             </div>
         </div>
     </div>
@@ -217,7 +236,7 @@
 <section class="portfolio" id="portfolio-area">
     <div class="container gt-path-head wow fadeInUp" data-wow-duration="1.5s">
         <span class="sub-heading alt-font">Path</span>
-        <h4 class="heading main-font">From the tutoring table to national strategy.</h4>
+        <h4 class="heading main-font" data-a11y-id="10" aria-level="3">From the tutoring table to national strategy.</h4>
         <p class="alt-font">Every role below is one she held before the current one. Read it in order. The national strategy at the top rests on the tutoring table at the bottom, and she is the one who says so.</p>
     </div>
     <div id="project-sec" class="project-sec">
@@ -231,7 +250,7 @@
                         <div class="row no-gutters">
                             <div class="col-10 offset-1 offset-lg-0 col-lg-4 animate-fade">
                                 <p class="gt-project-org alt-font">Indiana Department of Education</p>
-                                <h6 class="project-heading">Migrant Education Tutor</h6>
+                                <h6 class="project-heading" data-a11y-id="11" aria-level="4">Migrant Education Tutor</h6>
                                 <p class="project-text">Direct instruction with students whose schooling is interrupted by family movement for work. The tutoring table the national strategy still rests on.</p>
                             </div>
                         </div>
@@ -247,7 +266,7 @@
                         <div class="row no-gutters">
                             <div class="col-10 offset-1 offset-lg-0 col-lg-4 animate-fade">
                                 <p class="gt-project-org alt-font">Saint Xavier University</p>
-                                <h6 class="project-heading">Assistant Director of Campus Life</h6>
+                                <h6 class="project-heading" data-a11y-id="12" aria-level="4">Assistant Director of Campus Life</h6>
                                 <p class="project-text">Multicultural and leadership programmes. Student affairs practised at the scale of one campus, one cohort, one student at a time.</p>
                             </div>
                         </div>
@@ -263,7 +282,7 @@
                         <div class="row no-gutters">
                             <div class="col-10 offset-1 offset-lg-0 col-lg-4 animate-fade">
                                 <p class="gt-project-org alt-font">NASPA</p>
-                                <h6 class="project-heading">Latino Knowledge Community Representative</h6>
+                                <h6 class="project-heading" data-a11y-id="13" aria-level="4">Latino Knowledge Community Representative</h6>
                                 <p class="project-text">National student affairs body, representing a specific community of practice rather than speaking for the whole field.</p>
                             </div>
                         </div>
@@ -280,7 +299,7 @@
                             <div class="col-10 offset-1 offset-lg-0 col-lg-4 animate-fade">
                                 <p class="gt-project-org alt-font">Arizona State University</p>
                                 <!-- Title verified against her own LinkedIn profile, Aug 2009 to Aug 2011. -->
-                                <h6 class="project-heading">Assistant Coordinator, First Year Residential Experience</h6>
+                                <h6 class="project-heading" data-a11y-id="14" aria-level="3">Assistant Coordinator, First Year Residential Experience</h6>
                                 <p class="project-text">Supervising the live-in student staff who carry first-year students through the hardest transition in higher education, alongside a master's in higher and postsecondary education. Where practice met measurement.</p>
                             </div>
                         </div>
@@ -296,7 +315,7 @@
                         <div class="row no-gutters">
                             <div class="col-10 offset-1 offset-lg-0 col-lg-4 animate-fade">
                                 <p class="gt-project-org alt-font">OneGoal</p>
-                                <h6 class="project-heading">Senior Director of Postsecondary Support</h6>
+                                <h6 class="project-heading" data-a11y-id="15" aria-level="4">Senior Director of Postsecondary Support</h6>
                                 <p class="project-text">Scaling support for students through and beyond enrolment. The first role where the problem was not the student in front of her but the thousand she could not sit with.</p>
                             </div>
                         </div>
@@ -312,7 +331,7 @@
                         <div class="row no-gutters">
                             <div class="col-10 offset-1 offset-lg-0 col-lg-4 animate-fade">
                                 <p class="gt-project-org alt-font">Gates Foundation</p>
-                                <h6 class="project-heading">Deputy Director, Transformation at Scale</h6>
+                                <h6 class="project-heading" data-a11y-id="16" aria-level="4">Deputy Director, Transformation at Scale</h6>
                                 <p class="project-text">Postsecondary Success. Understand what works, implement it, learn from it, share it, so the next institution does not start from nothing.</p>
                             </div>
                         </div>
@@ -336,13 +355,13 @@
         <div class="row align-items-center">
             <div class="col-12 col-md-4 text-center">
                 <div class="user-img"><img src="torres/images/contact-img.jpg" width="300" height="300" class="rounded-circle" alt="Gabriela Torres"></div>
-                <h4 class="user-name">Gabriela Torres</h4>
+                <h4 class="user-name" data-a11y-id="17" aria-level="3">Gabriela Torres</h4>
                 <p class="user-designation">Deputy Director, Transformation at Scale</p>
             </div>
             <div class="col-12 col-md-8">
                 <div class="gt-contact-body">
                     <span class="sub-heading alt-font">Contact</span>
-                    <h4 class="heading main-font my-3">Reach her through the foundation.</h4>
+                    <h4 class="heading main-font my-3" data-a11y-id="18" aria-level="3">Reach her through the foundation.</h4>
                     <!-- The template's contact form was removed rather than left posting to "/".
                          A form that silently discards enquiries is worse than no form. -->
                     <p class="alt-font gt-contact-note">No personal email address or telephone number for Gabriela Torres is published anywhere public, so none is invented here. Her official profile is the correct route, and it is the one a serious enquiry should use.</p>
@@ -352,7 +371,7 @@
         </div>
         <div class="row">
             <div class="col-12 text-center gt-colophon">
-                <p class="alt-font">&copy; 2026 Gabriela Torres. Biographical detail on this page is drawn from her official Gates Foundation profile. No statistics, awards, quotations or affiliations appear here that are not stated there. Photography is illustrative.</p>
+                <p class="alt-font">© 2026 Gabriela Torres. Biographical detail on this page is drawn from her official Gates Foundation profile. No statistics, awards, quotations or affiliations appear here that are not stated there. Photography is illustrative.</p>
             </div>
         </div>
     </div>
@@ -397,6 +416,7 @@
 }());
 </script>
 
-<p style="margin:18px 0 0;font-size:12px;line-height:1.5;opacity:.6;letter-spacing:.02em">made by <a href="https://ranatahirbilal.com" rel="nofollow noopener" target="_blank" style="color:inherit;text-decoration:none;border-bottom:1px solid currentColor">Rana Tahir Bilal</a></p>
-</body>
-</html>
+<p style="margin:18px 0 0;font-size:12px;line-height:1.5;letter-spacing:.02em;opacity:1;color:#d8d8d8">made by <a href="https://ranatahirbilal.com" rel="nofollow noopener" target="_blank" style="color:inherit;text-decoration:none;border-bottom:1px solid currentColor">Rana Tahir Bilal</a> <span aria-hidden="true">›</span> <a href="accessibility.html" style="color:#d8d8d8">Accessibility</a></p>
+
+
+</body></html>
